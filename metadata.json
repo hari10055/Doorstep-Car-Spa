@@ -1,0 +1,6 @@
+{
+  "name": "Doorstep Car Spa",
+  "description": "Mobile car washing, interior cleaning, and detailing brought directly to your home driveway, garage, or office parking lot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
